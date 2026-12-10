@@ -26,4 +26,21 @@
     ion-button {
         margin-top: 24px;
     }
+
+}
+
+@media (min-width: 768px) {
+    :host {
+        justify-content: center;
+        align-items: center;
+    }
+
+    .tb-container {
+        height: auto;
+        min-height: auto;
+        background: #fff;
+        padding: 40px 32px;
+        border-radius: 16px;
+        box-shadow: 0 4px 24px rgba(0, 0, 0, 0.06);
+    }
 }
