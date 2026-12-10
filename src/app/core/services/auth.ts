@@ -41,17 +41,10 @@ export class AuthService {
     const { data, error } = await this.supabaseService.supabase.auth.getSession();
 
     if (error) {
-      this.toastService.error('Oops, something went wrong');
+      console.error('Error checking session', error);
       return false;
     }
-    if (data.session) return true;
 
-    const { data: refreshData, error: refreshError } = await this.supabaseService.supabase.auth.refreshSession();
-
-    if (refreshError) {
-      this.toastService.error('Oops, something went wrong');
-      return false;
-    }
-    return !!refreshData.session;
+    return !!data.session;
   }
 }
