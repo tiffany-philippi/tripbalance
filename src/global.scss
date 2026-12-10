@@ -218,3 +218,14 @@ ion-datetime-button::part(native) {
     background: var(--ion-background-color);
     box-sizing: border-box;
 }
+
+@media (min-width: 768px) {
+    ion-content {
+        --background: #F5F7FA;
+    }
+
+    .tb-container {
+        max-width: 40%;
+        margin: 0 auto;
+    }
+}
